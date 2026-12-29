@@ -1,0 +1,32 @@
+path,source,author,method,version,rights,sha256
+.gitattributes,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da
+CHECK.md,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,44e01dc6610c951df2c13485217ac94c20e9e02e71c4e09d1b808b8b93660579
+README.md,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,7077737d09007166bdd0d6942fdc46dfcaa61d1817227432151983526826f4a6
+SOURCES.md,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,516e1864f19f709a66a22fdb60bf1f410b230a56878f9307b8de152af39e1a96
+assets/config.js,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,7e2101b2daf44fa4db567619fb520247ced98f96e656b720133bc7003f3f079e
+brief/task.md,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,1bdc09d98f84bc8278b54a29756f4d7b2a7ff2b9771e34aed29c69e1170ef766
+evidence/clear.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,a24f67e5b7c60635dca9ab238322a9e62b8a4af0d318db22b63f4f2aa5752be2
+evidence/loss.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,b489da2ab8b34b665e46bc3bd787ba2f045f8e81edef74cc69650f7694788275
+evidence/negative.json,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,82c5ad4478095e333b58af858865c05895025bb31b65ae1567c61a12fe0f6f65
+evidence/reference.json,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,f4d3b18e9b432664cac44a131450645f3aa593a0866cf7487b5ad8d74903a1cf
+evidence/start-1366.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,dfa2acf05d27443c0148f928c5203f697480875fdd08fa9074bc3d5424e3991e
+evidence/starter.json,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,fc92765fa4da2ffb593289ee5dbc8c23501156a467bf8b2afdc4dfdefed2f390
+evidence/starter.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,18dfc806a0c31ebd3870088b0df26517bc7fa19688007c0608782718a1ecf301
+evidence/win.png,project,wsd465 / AI-assisted,runtime capture,1.0.0,SOURCES.md,6c0d07958bf1e7097ed1608a27b5c1e1c5f5ce84888d42fae6d8ba5afa325dc0
+playtest.md,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,56d7debe99a2760cd51e14b8f390c6062f6dfd282dd8658f3334afbf764da723
+playtest/agent.md,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,f97c9e65ec49ff16666ddf9d445d2bbc793abd7edc991582a7cd8285ab474892
+playtest/rubric.md,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,73ae42d6c961475e285e554a4b5e9b7f5cf9ed622c60e4de4510f5e74e2e2d0d
+reference/BUILD.md,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,1609dee360cc2b587dada226ca28ca98678fc90a6282fff6edfe0a90b6cc76fd
+reference/client.js,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,6a82ed4b366bfe2de918ff9e968e44128f23d2ba7a1f67c5a5fd7b79cc29428d
+reference/index.html,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,3e5817032093edddf4795eb9e92f64014c0f9d6f1d02593d3ebe1c17ec7829e6
+reference/rules.js,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,9fd139530821c9ac629e9da35613ec2c6fae3e6d5610bee3460569361939cce3
+reference/style.css,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,8a0a01fb3a496ff35e724434d9999ab98b75f1bdcaf317f435509feb659e7269
+rubric.csv,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,9e7d6bbdd4bdc74581c929d2fd4cf4fe6ef86f35e84f4289771839bf6bdf2595
+starter/client.js,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,6a82ed4b366bfe2de918ff9e968e44128f23d2ba7a1f67c5a5fd7b79cc29428d
+starter/index.html,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,94946b51526eef545fd68400430eda8f9bbf332d01fd6605df1347a15bdb907c
+starter/rules.js,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,dd6033b3c4e29f1a57a1c810f05dec0e4fd62aca4aca757e5bddf0c85e6bd80c
+starter/style.css,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,8a0a01fb3a496ff35e724434d9999ab98b75f1bdcaf317f435509feb659e7269
+tests/index.html,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,ca3b5eee0ed93373214c34498184c9cf0a64ea741b45cdbc3bd7c6b0b2829d01
+tests/style.css,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,8a0a01fb3a496ff35e724434d9999ab98b75f1bdcaf317f435509feb659e7269
+trial.cjs,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,02e525f6dbd1164920dac5e42e2932b985a190e9098f9fa3e0dc58efc6aea8e9
+verify.cjs,project,wsd465 / AI-assisted,authored,1.0.0,SOURCES.md,01e66fb50d4067a5e8da901d51fbc4c1458b2b0db59592127536b2f4bd773478

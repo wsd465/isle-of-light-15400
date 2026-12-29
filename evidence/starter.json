@@ -1,0 +1,352 @@
+{
+  "target": "starter",
+  "bad": false,
+  "passed": 5,
+  "total": 14,
+  "first": {
+    "step": 1,
+    "id": "R1",
+    "field": "precision",
+    "actual": [
+      510,
+      0
+    ],
+    "expected": [
+      504,
+      1
+    ],
+    "ok": false
+  },
+  "rows": [
+    {
+      "step": 1,
+      "id": "R1",
+      "field": "precision",
+      "actual": [
+        510,
+        0
+      ],
+      "expected": [
+        504,
+        1
+      ],
+      "ok": false
+    },
+    {
+      "step": 2,
+      "id": "R1",
+      "field": "cruise",
+      "actual": 515,
+      "expected": 509,
+      "ok": false
+    },
+    {
+      "step": 3,
+      "id": "R2",
+      "field": "triple",
+      "actual": 3,
+      "expected": 2,
+      "ok": false,
+      "snapshot": {
+        "level": 0,
+        "score": 0,
+        "base": 0,
+        "frame": 1,
+        "x": 500,
+        "y": 390,
+        "hp": 3,
+        "inv": 0,
+        "ammo": 1,
+        "wind": false,
+        "guide": 0,
+        "enemy": 12,
+        "bullets": [
+          {
+            "x": 500,
+            "y": 390,
+            "vx": 0,
+            "vy": 0
+          },
+          {
+            "x": 500,
+            "y": 390,
+            "vx": 0,
+            "vy": 0
+          },
+          {
+            "x": 500,
+            "y": 390,
+            "vx": 0,
+            "vy": 0
+          }
+        ],
+        "shots": [],
+        "phase": "run"
+      }
+    },
+    {
+      "step": 4,
+      "id": "R2",
+      "field": "protected",
+      "actual": 3,
+      "expected": 2,
+      "ok": false
+    },
+    {
+      "step": 5,
+      "id": "R2",
+      "field": "expiry",
+      "actual": 3,
+      "expected": 1,
+      "ok": false
+    },
+    {
+      "step": 6,
+      "id": "R2",
+      "field": "shield",
+      "actual": 22,
+      "expected": 22,
+      "ok": true
+    },
+    {
+      "step": 7,
+      "id": "R3",
+      "field": "clear",
+      "actual": [
+        "run",
+        0
+      ],
+      "expected": [
+        "clear",
+        1
+      ],
+      "ok": false,
+      "snapshot": {
+        "level": 0,
+        "score": 0,
+        "base": 0,
+        "frame": 150,
+        "x": 500,
+        "y": 390,
+        "hp": 3,
+        "inv": 0,
+        "ammo": 1,
+        "wind": false,
+        "guide": 0,
+        "enemy": 12,
+        "bullets": [],
+        "shots": [],
+        "phase": "run"
+      }
+    },
+    {
+      "step": 8,
+      "id": "R3",
+      "field": "dock",
+      "actual": "run",
+      "expected": "win",
+      "ok": false,
+      "snapshot": {
+        "level": 0,
+        "score": 0,
+        "base": 0,
+        "frame": 400,
+        "x": 650,
+        "y": 390,
+        "hp": 3,
+        "inv": 0,
+        "ammo": 1,
+        "wind": false,
+        "guide": 0,
+        "enemy": 12,
+        "bullets": [],
+        "shots": [],
+        "phase": "run"
+      }
+    },
+    {
+      "step": 9,
+      "id": "R4",
+      "field": "loss",
+      "actual": "run",
+      "expected": "loss",
+      "ok": false,
+      "snapshot": {
+        "level": 1,
+        "score": 0,
+        "base": 0,
+        "frame": 1800,
+        "x": 500,
+        "y": 390,
+        "hp": 3,
+        "inv": 0,
+        "ammo": 1,
+        "wind": false,
+        "guide": 0,
+        "enemy": 22,
+        "bullets": [],
+        "shots": [],
+        "phase": "run"
+      }
+    },
+    {
+      "step": 10,
+      "id": "R4",
+      "field": "retry",
+      "actual": {
+        "level": 1,
+        "score": 0,
+        "base": 0,
+        "frame": 0,
+        "x": 500,
+        "y": 390,
+        "hp": 3,
+        "inv": 0,
+        "ammo": 1,
+        "wind": false,
+        "guide": 0,
+        "enemy": 22,
+        "bullets": [],
+        "shots": [],
+        "phase": "ready"
+      },
+      "expected": {
+        "level": 1,
+        "score": 0,
+        "base": 0,
+        "frame": 0,
+        "x": 500,
+        "y": 390,
+        "hp": 3,
+        "inv": 0,
+        "ammo": 1,
+        "wind": false,
+        "guide": 0,
+        "enemy": 22,
+        "bullets": [],
+        "shots": [],
+        "phase": "ready"
+      },
+      "ok": true
+    },
+    {
+      "step": 11,
+      "id": "R4",
+      "field": "loss",
+      "actual": "run",
+      "expected": "loss",
+      "ok": false,
+      "snapshot": {
+        "level": 1,
+        "score": 0,
+        "base": 0,
+        "frame": 1800,
+        "x": 500,
+        "y": 390,
+        "hp": 3,
+        "inv": 0,
+        "ammo": 1,
+        "wind": false,
+        "guide": 0,
+        "enemy": 22,
+        "bullets": [],
+        "shots": [],
+        "phase": "run"
+      }
+    },
+    {
+      "step": 12,
+      "id": "R4",
+      "field": "retry",
+      "actual": {
+        "level": 1,
+        "score": 0,
+        "base": 0,
+        "frame": 0,
+        "x": 500,
+        "y": 390,
+        "hp": 3,
+        "inv": 0,
+        "ammo": 1,
+        "wind": false,
+        "guide": 0,
+        "enemy": 22,
+        "bullets": [],
+        "shots": [],
+        "phase": "ready"
+      },
+      "expected": {
+        "level": 1,
+        "score": 0,
+        "base": 0,
+        "frame": 0,
+        "x": 500,
+        "y": 390,
+        "hp": 3,
+        "inv": 0,
+        "ammo": 1,
+        "wind": false,
+        "guide": 0,
+        "enemy": 22,
+        "bullets": [],
+        "shots": [],
+        "phase": "ready"
+      },
+      "ok": true
+    },
+    {
+      "step": 13,
+      "id": "R4",
+      "field": "reset",
+      "actual": [
+        {
+          "level": 0,
+          "score": 0,
+          "base": 0,
+          "frame": 0,
+          "x": 500,
+          "y": 390,
+          "hp": 3,
+          "inv": 0,
+          "ammo": 1,
+          "wind": false,
+          "guide": 0,
+          "enemy": 12,
+          "bullets": [],
+          "shots": [],
+          "phase": "ready"
+        },
+        {}
+      ],
+      "expected": [
+        {
+          "level": 0,
+          "score": 0,
+          "base": 0,
+          "frame": 0,
+          "x": 500,
+          "y": 390,
+          "hp": 3,
+          "inv": 0,
+          "ammo": 1,
+          "wind": false,
+          "guide": 0,
+          "enemy": 12,
+          "bullets": [],
+          "shots": [],
+          "phase": "ready"
+        },
+        {}
+      ],
+      "ok": true
+    },
+    {
+      "step": 14,
+      "id": "R4",
+      "field": "pause",
+      "actual": 0,
+      "expected": 0,
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+编号,需求,操作,通过条件,可复核实测,证据,结论
+R1,可用键盘或指针航行、精移、射击与转风。,出航后向右精移 2 帧，再巡航 1 帧。,横坐标从 500 到 504 再到 509，教学只推进一次。,"precision=[504, 1] / cruise=509","evidence/reference.json # 1,2 | evidence/start-1366.png",是
+R2,同帧多点碰撞只扣一次，保护到第 60 步解除。,同帧放三枚重叠弹，持续接触。另在二关未转风时连射。,首次船体 2，后续 59 步仍为 2，再一步为 1。未转风时节点仍为 22。,triple=2 / protected=2 / expiry=1 / shield=22,"evidence/reference.json # 3,4,5,6 | evidence/start-1366.png",是
+R3,首关通过可去第二关，也能直接跳过教学。,首关原地按 Shift 和 J，第二关转风再向右移 30 帧并射击。,先显示首关通过，再抵港。第二关没有引导线。,"clear=['clear', 1] / dock=win","evidence/reference.json # 7,8 | evidence/start-1366.png",是
+R4,失败重试保留关卡起点，完整重开清空全部缓存。,二关不动至失败并重试两次，开启连射再清空两次，暂停后输入。,关卡、积分、船体与对应初态一致，缓存为空，暂停不计时。,"loss=loss / retry={'level': 1, 'score': 0, 'base': 0, 'frame': 0, 'x': 500, 'y': 390, 'hp': 3, 'inv': 0, 'ammo': 1, 'w / loss=loss / retry={'level': 1, 'score': 0, 'base': 0, 'frame': 0, 'x': 500, 'y': 390, 'hp': 3, 'inv': 0, 'ammo': 1, 'w / reset=[{'level': 0, 'score': 0, 'base': 0, 'frame': 0, 'x': 500, 'y': 390, 'hp': 3, 'inv': 0, 'ammo': 1, ' / pause=0","evidence/reference.json # 9,10,11,12,13,14 | evidence/start-1366.png",是
+V,视觉,打开实测截图并核对实机,主体可见，重要读数未遮挡，操作区可用；任何一项不符判否,本机复核通过,evidence/start-1366.png | evidence/win.png,是
